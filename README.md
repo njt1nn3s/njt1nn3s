@@ -27,10 +27,10 @@ No DNI's!
   ༺｡° .ᘛ𓆩♡𓆪ᘚ. °｡༻
   
 : ̗̀➛ ʟɪᴛᴛʟᴇ ᴀʙᴏᴜᴛ ᴍᴇ ɪғ ʏᴏᴜ'ʀᴇ ᴄᴜʀɪᴏᴜs!!!ˏˋ°•*⁀➷
-  
-• 16 yrs
 
-• INFP-T
+• 17 yrs
+
+•  ENFP
 
 • chill with most everything B)
 
